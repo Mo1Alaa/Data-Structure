@@ -1,0 +1,20 @@
+﻿  CircularQueue.cpp
+  FCFS_Processor.cpp
+  LinkedList.cpp
+  Node.cpp
+  PiorityQueue.cpp
+  Process.cpp
+  Processor.cpp
+D:\CIE Semester 2 spring 2023\Data Structrue\Project\Project\project\Processor.cpp(34,30): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  project.cpp
+  QueueArray.cpp
+  QueueLinkedList.cpp
+  RR_Processor.cpp
+  Schedular.cpp
+D:\CIE Semester 2 spring 2023\Data Structrue\Project\Project\project\Schedular.cpp(1033,13): warning C4101: 'FCFSIndex': unreferenced local variable
+  SJF_Processor.cpp
+  UI.cpp
+  Generating Code...
+D:\CIE Semester 2 spring 2023\Data Structrue\Project\Project\project\Schedular.cpp(1074): warning C4715: 'Schedular::DetectFCFSProcessor': not all control paths return a value
+D:\CIE Semester 2 spring 2023\Data Structrue\Project\Project\project\PiorityQueue.cpp(64): warning C4715: 'PiorityQueue::Dequeue': not all control paths return a value
+  project.vcxproj -> D:\CIE Semester 2 spring 2023\Data Structrue\Project\Project\x64\Debug\Data_Structure_Project.exe
